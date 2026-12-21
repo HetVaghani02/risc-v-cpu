@@ -2,7 +2,7 @@
 
 A clean, synthesizable, 32-bit in-order **RISC-V (RV32I + Zicsr)** processor core implemented in **SystemVerilog (IEEE 1800-2017)**.
 
-![RV32I + Zicsr 5-Stage Pipelined RISC-V Core Architecture](docs/architecture.png)
+![5-Stage Pipelined RISC-V Core Architecture](docs/architecture.png)
 
 ## Key Features
 
